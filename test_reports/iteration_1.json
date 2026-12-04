@@ -1,0 +1,30 @@
+{
+  "passed": 10,
+  "failed": 1,
+  "bugs": [
+    {
+      "severity": "high",
+      "evidence": "Backend pytest test_tscheck_reset_sample.py: POST /api/research/reset-sample returned 200 with count=184, but subsequent GET /api/research/responses returned 368 rows instead of exactly 184. Repeated reset calls append another sample rather than restoring deterministically."
+    }
+  ],
+  "action_items": [
+    {
+      "severity": "high",
+      "item": "Fix POST /api/research/reset-sample so it clears/replaces the existing research response collection before inserting the deterministic 184-row sample; rerun reset and overview persistence checks."
+    }
+  ],
+  "retest_needed": true,
+  "checks": [
+    {"criterion":"Overview loads with seeded research data and four KPI cards","name":"overview-kpi-seeded-data","lane":"browser","status":"passed","evidence":"Overview rendered KPI row; reset flow showed Live research sample · 184 responses and all four KPI values."},
+    {"criterion":"Overview filters compare stakeholder roles and adoption levels","name":"overview-filters-compare","lane":"browser","status":"passed","evidence":"Educator filter showed 68 responses; High adoption changed the KPI; reset filters returned active All roles and All levels."},
+    {"criterion":"Analytics charts and insight content are visible and usable","name":"analytics-and-deep-insights","lane":"browser","status":"passed","evidence":"All four chart containers rendered; Deep insights rendered equation, three insight cards, and pilot stages 01–05."},
+    {"criterion":"Survey validates and captures a response","name":"survey-validates-and-captures","lane":"browser","status":"passed","evidence":"Survey fields rendered; POST /api/research/responses returned 200 with an id; confirmation banner displayed the research ID prefix."},
+    {"criterion":"Survey validates and captures a response","name":"test_tscheck_survey_response","lane":"backend","status":"passed","evidence":"HTTP POST /api/research/responses returned 200 and returned the created row with the tscheck feedback marker and id."},
+    {"criterion":"Survey response persists and refreshes sample count","name":"survey-response-refreshes-overview","lane":"browser","status":"passed","evidence":"After reset and a successful survey submission, navigating to Overview displayed KPI total 185."},
+    {"criterion":"Reset sample data restores deterministic sample","name":"reset-sample-restores-count","lane":"browser","status":"passed","evidence":"UI reset request returned 200; live label showed 184 responses and active role/adoption filters cleared. Backend verification separately found persistence defect."},
+    {"criterion":"Reset sample data restores deterministic sample","name":"test_tscheck_reset_sample","lane":"backend","status":"failed","evidence":"HTTP POST /api/research/reset-sample returned 200/count 184, but GET /api/research/responses returned 368 rows, violating exact restoration."},
+    {"criterion":"Export summary control works","name":"export-summary-downloads-report","lane":"browser","status":"passed","evidence":"Export summary initiated a download named edusustain-research-summary.txt."},
+    {"criterion":"Responsive layout remains usable on mobile","name":"mobile-layout-usable","lane":"browser","status":"passed","evidence":"At 390px viewport dashboard, survey, and insights rendered with no horizontal document overflow."},
+    {"criterion":"Overview loads with seeded research data and four KPI cards","name":"test_tscheck_overview_responses","lane":"backend","status":"passed","evidence":"HTTP GET /api/research/responses returned 200 with response rows containing all three roles and adoption/KM fields."}
+  ]
+}

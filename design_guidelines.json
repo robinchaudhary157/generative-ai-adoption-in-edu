@@ -1,0 +1,314 @@
+{
+  "project_title": "EduSustain AI: Perceived Threats & Knowledge Management Research Dashboard",
+  "theme_strategy": {
+    "default_mode": "light",
+    "theme_description": "Academic research dashboard with a bespoke Deep Emerald (#064E3B / #022c22) and Soft Sage (#E2EBE4 / #D1E0D7) palette. Pure clean white paper surfaces, whisper-soft green-tinted borders, and muted typography. Grounded, organic, authoritative, and sustainable aesthetic designed specifically for academic viva, college project presentation, and leadership evaluation without feeling sterile or like standard SaaS blue.",
+    "emotional_archetype": "ARCHETYPE 1: ORGANIC & EARTHY (Academic Rigor, Sustainable Pedagogy, Trust)",
+    "no_sign_in": true,
+    "no_ai_chat": true
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Manrope Variable, sans-serif",
+      "body": "Geist Variable, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "mono": "IBM Plex Mono, monospace"
+    },
+    "hierarchy": {
+      "h1": "text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#064E3B] leading-tight",
+      "h2": "text-2xl sm:text-3xl font-semibold tracking-tight text-[#0F291E]",
+      "h3": "text-xl sm:text-2xl font-semibold text-[#1B3B2B]",
+      "h4": "text-base sm:text-lg font-medium text-[#111827]",
+      "subtitles": "text-base sm:text-lg text-[#3D5A4C] leading-relaxed",
+      "body": "text-sm sm:text-base text-[#2D3748] leading-relaxed",
+      "caption_labels": "text-xs font-semibold uppercase tracking-[0.15em] text-[#047857]"
+    },
+    "rules": "Never use Inter for headings. Always ensure letter-spacing is tight on headings and loose tracking on uppercase overlines. Headings should be in dark forest/emerald tones instead of flat pitch black."
+  },
+  "colors": {
+    "palette": {
+      "primary_deep_emerald": "#064E3B",
+      "primary_hover": "#022C22",
+      "emerald_tint": "#047857",
+      "emerald_accent_bright": "#10B981",
+      "soft_sage_bg": "#F4F7F5",
+      "soft_sage_surface": "#EAEFEA",
+      "soft_sage_pill": "#DFE8E1",
+      "border_subtle": "#D4E0D7",
+      "border_card": "#E2EBE5",
+      "card_white": "#FFFFFF",
+      "text_main": "#112211",
+      "text_body": "#2D3748",
+      "text_muted": "#526B5D",
+      "text_light": "#768E80",
+      "danger_threat_alert": "#E11D48",
+      "danger_subtle_bg": "#FFF1F2",
+      "danger_subtle_border": "#FFE4E6",
+      "warning_amber": "#D97706",
+      "warning_subtle_bg": "#FFFBEB",
+      "info_slate": "#3B82F6",
+      "success_green": "#059669",
+      "success_subtle_bg": "#ECFDF5"
+    },
+    "chart_palette": {
+      "emerald": "#064E3B",
+      "teal_sage": "#0D9488",
+      "sage_light": "#6EE7B7",
+      "threat_coral": "#F43F5E",
+      "amber_warning": "#F59E0B",
+      "slate_navy": "#1E3A8A",
+      "neutral_grid": "#E2EBE5"
+    }
+  },
+  "visual_enhancers": {
+    "surface_treatment": "Crisp paper surfaces on Soft Sage canvas (#F4F7F5). Cards have 1px solid border (#E2EBE5) with nested radius 16px (rounded-2xl) and whisper ambient shadows: shadow-[0_4px_20px_-4px_rgba(6,78,59,0.05)].",
+    "gradient_strategy": "Subtle, restricted gradients only: bg-gradient-to-br from-white via-white to-[#F2F7F4]. Header uses backdrop-blur-xl bg-white/80 border-b border-[#D4E0D7]. NEVER use harsh tech neon gradients.",
+    "badges": "Pill badges with soft sage or pastel alert backgrounds: px-3 py-1 rounded-full text-xs font-semibold tracking-wide border.",
+    "subtle_patterns": "Gentle dot matrix or noise opacity in hero KPI header for academic pedigree feeling."
+  },
+  "layout_hierarchy": {
+    "header_nav": {
+      "type": "Fixed sticky top navbar with glassmorphism (backdrop-blur-xl bg-white/85 border-b border-[#D4E0D7] z-50)",
+      "contents": [
+        "Brand Logo: Emerald leaf/book crest icon + 'EduSustain AI' + 'Research Lab 2026' pill badge",
+        "Tab Navigation items: Overview (Dashboard), Survey Tool (Data Capture), Deep Insights & Pilot Recommendations",
+        "Role Filter / Scope Quick Switch: All Roles | Educators | Students | Administrators",
+        "Action: 'Download Report / Summary' button and 'Reset to Sample Data' trigger"
+      ]
+    },
+    "view_1_overview_dashboard": {
+      "section_1_hero_metrics": {
+        "layout": "Tetris Bento Grid (4 Key Metric KPI Cards)",
+        "cards": [
+          {
+            "id": "kpi-responses",
+            "title": "Total Survey Sample",
+            "value": "184 Respondents",
+            "subtitle": "Cross-sectional data across 12 institutions",
+            "accent": "Deep Emerald",
+            "test_id": "kpi-total-responses"
+          },
+          {
+            "id": "kpi-adoption-rate",
+            "title": "Avg. Generative AI Adoption",
+            "value": "71.4%",
+            "subtitle": "+18% accelerated in academic year 2025-2026",
+            "accent": "Teal Emerald",
+            "test_id": "kpi-avg-adoption"
+          },
+          {
+            "id": "kpi-threat-index",
+            "title": "Perceived Threat Index",
+            "value": "3.82 / 5.0",
+            "subtitle": "Job displacement & cognitive over-reliance concerns",
+            "accent": "Rose Coral",
+            "test_id": "kpi-threat-level"
+          },
+          {
+            "id": "kpi-km-readiness",
+            "title": "Knowledge Mgmt. Readiness",
+            "value": "42.6%",
+            "subtitle": "Critical gap in institutional policy & ethics guidelines",
+            "accent": "Amber Gold",
+            "test_id": "kpi-km-readiness"
+          }
+        ]
+      },
+      "section_2_interactive_filters": {
+        "role_filter": "Select/Pills for: All Stakeholders, Educators (Faculty), Students (Undergrad & Grad), Academic Administrators",
+        "adoption_level_filter": "All Levels, High Adoption, Moderate, Low / Hesitant",
+        "test_id": "dashboard-filter-bar"
+      },
+      "section_3_chart_matrix": {
+        "layout": "2-column & asymmetric bento grid for analytical depth",
+        "charts": [
+          {
+            "name": "Adoption vs. Threat Correlation by Role",
+            "type": "Grouped Bar or Dual-axis chart with Recharts",
+            "description": "Compares AI adoption rate (%) against Threat Perception Score (1-5) across Faculty, Students, and Administrators.",
+            "test_id": "chart-adoption-threat-role"
+          },
+          {
+            "name": "Dominant Perceived Threats Breakdown",
+            "type": "Horizontal Stacked Bar / Ranked Metric Cards",
+            "categories": ["Academic Integrity / Cheating", "Cognitive Atrophy & Over-reliance", "Faculty Job Displacement / Workload", "Data Privacy & IP Leakage", "Digital Inequity & Tool Cost"],
+            "test_id": "chart-perceived-threats"
+          },
+          {
+            "name": "Knowledge Management Maturity Radar / Bar",
+            "type": "Category Assessment Bar / Progress Metric",
+            "pillars": ["Formal Faculty AI Training", "Institutional Ethics Code", "Approved Tool Sandboxes", "Curriculum Redesign Support", "Student Literacy Workshops"],
+            "test_id": "chart-km-practices"
+          },
+          {
+            "name": "Social Sustainability Indicators",
+            "type": "Area Chart or Donut Distribution",
+            "dimensions": ["Equitable Tool Access", "Neurodiverse Inclusivity", "Quality of Mentorship", "Affordability / Licensing Divide"],
+            "test_id": "chart-social-sustainability"
+          }
+        ]
+      },
+      "section_4_plain_language_callouts": {
+        "description": "Viva-ready synthesized takeaway cards explaining the empirical relationship between KM, Threat, and Sustainability.",
+        "callouts": [
+          "Finding 1: High Knowledge Management readiness correlates with 48% reduction in educator panic and 2.3x higher ethical utilization.",
+          "Finding 2: Students report major productivity gains (78%) but cite high anxiety over opaque AI detection false positives.",
+          "Finding 3: Administrators without clear institutional policies experience 3x more compliance and privacy breach alerts."
+        ]
+      }
+    },
+    "view_2_survey_experience": {
+      "structure": "Clean, multi-step or segmented single-page research survey form with immediate live analytics recalculation",
+      "test_id": "survey-container",
+      "fields": [
+        {
+          "name": "respondent_role",
+          "label": "Primary Institutional Role",
+          "type": "Radio Group Cards: Educator / Faculty | Student | Academic Administrator | Researcher",
+          "test_id": "survey-role-select"
+        },
+        {
+          "name": "institution_type",
+          "label": "Institution Category",
+          "type": "Public University | Private College | Community College | Research Institute",
+          "test_id": "survey-institution-type"
+        },
+        {
+          "name": "ai_adoption_level",
+          "label": "Current AI Adoption Frequency",
+          "type": "Slider / Tier selector (1: Never to 5: Daily Workflow Integration)",
+          "test_id": "survey-adoption-level"
+        },
+        {
+          "name": "perceived_threats",
+          "label": "Perceived Threats & Vulnerabilities (Select all that apply)",
+          "type": "Checkbox Grid: Job Displacement, Cognitive Skill Degradation, Evaluation Fairness, Data Privacy Violations, Widening Equity Gap",
+          "test_id": "survey-threats-checkboxes"
+        },
+        {
+          "name": "km_readiness",
+          "label": "Institutional Knowledge Management Status",
+          "type": "Likert Scale (1-5) on: Formal Training Availability, Clear Ethical Guidelines, IT Support & Repository Access",
+          "test_id": "survey-km-rating"
+        },
+        {
+          "name": "social_sustainability_impact",
+          "label": "Impact on Social Sustainability & Educational Inclusivity",
+          "type": "Likert Scale (1-5) on: Improves Access for Diverse Learners, Democratizes Tutoring, Threatens Underfunded Programs",
+          "test_id": "survey-sustainability-rating"
+        },
+        {
+          "name": "qualitative_feedback",
+          "label": "Key Recommendation / Concern for Policy Makers",
+          "type": "Textarea with character count and academic prompts",
+          "test_id": "survey-feedback-text"
+        }
+      ],
+      "submission_flow": {
+        "button": "Submit Survey Response (Updates Live Research Sample)",
+        "test_id": "survey-submit-button",
+        "feedback": "Toast via Sonner + animated success confirmation banner displaying respondent ID and recalculating dashboard KPIs dynamically in state."
+      }
+    },
+    "view_3_insights_and_pilot_program": {
+      "title": "Strategic Insights & Sustainable AI Implementation Pilot",
+      "description": "Turnkey framework for educators and administrators presenting this capstone/project to academic examiners.",
+      "components": [
+        {
+          "section": "Core Thesis & Academic Model",
+          "content": "Threat Perception (T) mediated by Knowledge Management (KM) directly governs Sustainable Adoption (SA). When KM is active, Perceived Threat shifts from existential fear to manageable governance."
+        },
+        {
+          "section": "5-Stage Small-Scale Pilot Framework",
+          "steps": [
+            "Stage 1: Institutional AI Audit & Baseline Threat Mapping",
+            "Stage 2: Open Knowledge Repository & Prompt Library Launch",
+            "Stage 3: Faculty Co-Design of Assessment Rubrics (Process vs. Output)",
+            "Stage 4: Student AI Equity Sandbox (Sponsored enterprise accounts to prevent digital divide)",
+            "Stage 5: Continuous Sustainability Metric Review (Quarterly social audit)"
+          ],
+          "test_id": "pilot-framework-accordion"
+        },
+        {
+          "section": "Downloadable Executive Summary / Viva Defense Cheat Sheet",
+          "description": "Clean printable modal or structured summary table summarizing research questions, statistical correlations, and policy actions.",
+          "test_id": "viva-defense-summary-btn"
+        }
+      ]
+    }
+  },
+  "component_guidance_for_js": {
+    "framework": "React 19 with Vite, Tailwind CSS v4, Lucide React icons, Recharts for data visualizations, and Sonner for toast notifications.",
+    "file_structure_plan": [
+      "/app/frontend/src/components/HeaderNav.jsx - Sticky navigation with logo, view switcher, role filter, and sample data status",
+      "/app/frontend/src/components/KpiMetricsRow.jsx - Bento metric cards with emerald/sage badges and micro-trends",
+      "/app/frontend/src/components/AnalyticsCharts.jsx - Recharts implementations for role adoption, threats breakdown, KM radar, and sustainability metrics",
+      "/app/frontend/src/components/SurveyForm.jsx - Research survey with role cards, Likert scales, multi-select threat matrix, and instant state refresh",
+      "/app/frontend/src/components/InsightsPilotSection.jsx - Small-scale implementation pilot blueprint, policy recommendations, and viva talking points",
+      "/app/frontend/src/components/SampleDataBanner.jsx - Status bar indicating seeded sample size with quick reset or export button",
+      "/app/frontend/src/data/initialResearchData.js - Robust seeded sample of 184 responses across Educators, Students, and Administrators with realistic distributions"
+    ],
+    "state_management": "Use React useState and useEffect at App.jsx level to hold surveyResponses. Whenever SurveyForm submits, append the new survey entry to surveyResponses array, immediately recomputing averages, threat indexes, and chart aggregations in real-time."
+  },
+  "image_urls": {
+    "category_campus_academic": {
+      "primary_hero_bg": "https://images.unsplash.com/photo-1576495199011-eb94736d05d6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHx1bml2ZXJzaXR5JTIwY2FtcHVzJTIwc3R1ZGVudHN8ZW58MHx8fHwxNzk2NDA0NzA5fDA&ixlib=rb-4.1.0&q=85",
+      "description": "University campus students walking near modern glass research facility, used as low-opacity subtle header accent",
+      "usage": "Use with overlay: bg-white/90 or bg-[#F4F7F5]/90 for subtle texture in research introduction header"
+    },
+    "category_classroom_tech": {
+      "classroom_lecture": "https://images.unsplash.com/photo-1758270704262-ecc82b23dc37?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwyfHxwcm9mZXNzb3IlMjBsZWN0dXJlJTIwaGFsbHxlbnwwfHx8fDE3OTY0MDQ3MTl8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Professor actively lecturing in modern tiered university hall",
+      "usage": "Used in the Insights / Pilot program case study banner"
+    },
+    "category_computer_lab": {
+      "digital_lab": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwyfHxjbGFzc3Jvb20lMjBkaWdpdGFsJTIwbGVhcm5pbmd8ZW58MHx8fHwxNzk2NDA0NzA5fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Students collaborating in tech-enabled collaborative seminar room",
+      "usage": "Used in Social Sustainability & Inclusivity deep-dive card"
+    }
+  },
+  "motion_and_interactions": {
+    "tab_switching": "Smooth fade-in transition with 150ms opacity/transform shift",
+    "card_hover": "Hover lifts: hover:-translate-y-0.5 hover:shadow-md transition-all duration-200",
+    "chart_tooltips": "Clean rounded-xl background (#064E3B text-white or crisp white with emerald borders) with zero jitter",
+    "survey_feedback": "Animated checkmark indicator on successful survey submission with immediate numeric bump in response counter"
+  },
+  "accessibility_and_testing": {
+    "wcag_compliance": "Normal text contrast >= 4.5:1, large headings >= 3:1. High-contrast deep emerald text on sage and white surfaces.",
+    "testing_data_testids": [
+      "nav-tab-overview",
+      "nav-tab-survey",
+      "nav-tab-insights",
+      "filter-role-all",
+      "filter-role-educators",
+      "filter-role-students",
+      "filter-role-administrators",
+      "kpi-total-responses",
+      "kpi-avg-adoption",
+      "kpi-threat-level",
+      "kpi-km-readiness",
+      "chart-adoption-threat-role",
+      "chart-perceived-threats",
+      "chart-km-practices",
+      "chart-social-sustainability",
+      "survey-role-select",
+      "survey-institution-type",
+      "survey-adoption-level",
+      "survey-threats-checkboxes",
+      "survey-km-rating",
+      "survey-sustainability-rating",
+      "survey-feedback-text",
+      "survey-submit-button",
+      "reset-sample-data-btn",
+      "export-summary-btn"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. Write clean React .jsx code (no .tsx). Keep component code self-contained and modular.",
+    "2. Implement a rich initial research dataset of 184 responses covering 3 distinct personas: Educators (n=68), Students (n=82), and Administrators (n=34). Ensure realistic distribution where Educators perceive higher displacement threat, Students perceive high utility but detection anxiety, and Admins lack formal KM policy.",
+    "3. Ensure the Role filter and Adoption Level filter actively filter both the KPI summary cards and the analytics charts.",
+    "4. When a user fills out the Survey form, immediately append the new response to the in-memory array, display a success toast via sonner, and automatically refresh the metrics and charts.",
+    "5. Provide a 'Reset Sample Data' button so evaluators can test submission and revert anytime.",
+    "6. Adhere strictly to the Deep Emerald (#064E3B) and Soft Sage (#F4F7F5, #EAEFEA) theme with white paper cards. Do not use generic tech-purple or standard SaaS blue.",
+    "7. Include all specified data-testid attributes for automated testing verification."
+  ]
+}

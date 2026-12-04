@@ -1,0 +1,86 @@
+{
+  "passed": 11,
+  "failed": 0,
+  "bugs": [],
+  "action_items": [],
+  "retest_needed": false,
+  "checks": [
+    {
+      "criterion": "Overview loads with seeded research data and four KPI cards",
+      "name": "overview-kpi-seeded-data",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Reran local browser check successfully; overview rendered seeded 184-response state and all four KPI cards with no console errors."
+    },
+    {
+      "criterion": "Overview filters compare stakeholder roles and adoption levels",
+      "name": "overview-filters-compare",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Reran filter flow successfully; role/adoption changes updated KPIs and reset restored default filters with no console errors."
+    },
+    {
+      "criterion": "Analytics charts and insight content are visible and usable",
+      "name": "analytics-and-deep-insights",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Reran successfully; all analytics visualizations and Deep insights equation, recommendations, and five pilot stages rendered with no console errors."
+    },
+    {
+      "criterion": "Survey validates and captures a response",
+      "name": "survey-validates-and-captures",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Reran through public preview URL successfully; survey submission displayed confirmation/research ID with no console errors."
+    },
+    {
+      "criterion": "Survey validates and captures a response",
+      "name": "test_tscheck_survey_response",
+      "lane": "backend",
+      "status": "passed",
+      "evidence": "pytest HTTP assertion passed: POST /api/research/responses returned 200 and returned the created tscheck row with an id."
+    },
+    {
+      "criterion": "Survey response persists and refreshes sample count",
+      "name": "survey-response-refreshes-overview",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Reran successfully; submitted response persisted and Overview refreshed to the expected increased total with no console errors."
+    },
+    {
+      "criterion": "Reset sample data restores deterministic sample",
+      "name": "reset-sample-restores-count",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Reran successfully; reset returned the UI to 184 responses and cleared active filters with no console errors."
+    },
+    {
+      "criterion": "Reset sample data restores deterministic sample",
+      "name": "test_tscheck_reset_sample",
+      "lane": "backend",
+      "status": "passed",
+      "evidence": "pytest HTTP assertions passed: reset endpoint returned 200/count 184 and subsequent GET /api/research/responses returned exactly 184 rows, including repeated reset/read verification."
+    },
+    {
+      "criterion": "Export summary control works",
+      "name": "export-summary-downloads-report",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Reran successfully; export initiated edusustain-research-summary.txt download with no console errors."
+    },
+    {
+      "criterion": "Responsive layout remains usable on mobile",
+      "name": "mobile-layout-usable",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Reran at 390px viewport successfully; dashboard, survey, and insights remained usable without horizontal document overflow or console errors."
+    },
+    {
+      "criterion": "Overview loads with seeded research data and four KPI cards",
+      "name": "test_tscheck_overview_responses",
+      "lane": "backend",
+      "status": "passed",
+      "evidence": "pytest HTTP assertion passed: GET /api/research/responses returned 200 with seeded rows containing all required role and adoption/KM fields."
+    }
+  ]
+}
