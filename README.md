@@ -1,4 +1,4 @@
-# EduSustain AI — Generative AI Adoption in Education
+# EduSustain AI: Generative AI Adoption in Education
 
 Built as a survey and analytics dashboard to look into how perceived AI threats and knowledge management affect generative AI adoption in education for social sustainability.
 
