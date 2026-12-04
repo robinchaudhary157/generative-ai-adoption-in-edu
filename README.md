@@ -1,6 +1,6 @@
 # EduSustain AI — Generative AI Adoption in Education
 
-A research dashboard for the project **"Impact of Perceived Threats and Knowledge Management on Generative AI Adoption in Education for Social Sustainability."**
+Built as a survey and analytics dashboard to look into how perceived AI threats and knowledge management affect generative AI adoption in education for social sustainability.
 
 Generative AI can help teaching and learning, but people also worry about job loss, privacy, unfair assessment and becoming too dependent on it. This project asks one question: **does good knowledge management (training, clear ethical guidelines, shared support) help schools and colleges adopt AI in a way that stays fair and inclusive?**
 
